@@ -1,13 +1,9 @@
-# Welcome aboard my code station>🚀
+# Welcome aboard my code station <img align="right" src="https://media1.tenor.com/m/sOc_n7d1QWMAAAAd/turn-anime.gif" width="50" height="50" />🚀
 
 I am caoyu who currently working as a Java Software Developer, while diving deep into AI Agent frameworks and Python. I am passionate about becoming an active open-source contributor to learn, collaborate, and grow with the community.
 
 <p align="center">  
-  <img align="middle" src="https://media1.tenor.com/m/sOc_n7d1QWMAAAAd/turn-anime.gif" width="120" height="120"  alt=""/>
-</p>
-
-<p align="center">
-  <img align="right" src="https://media1.tenor.com/m/p0kz7NOqxTkAAAAC/kaito-typing.gif" width="300" height="300"  alt=""/>
+  <img align="middle" src="https://media1.tenor.com/m/p0kz7NOqxTkAAAAC/kaito-typing.gif" width="120" height="120"  alt=""/>
 </p>
 
 - 🎓 Graduated from [Lanzhou University](https://www.lzu.edu.cn) with a degree in Computer Science
