@@ -1,6 +1,6 @@
 # Welcome aboard my code station <img align="right" src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="50" height="50" />🚀
 
-I am caoyu, a Computer Science graduate from Lanzhou University. I am currently working as a Java Software Developer, while diving deep into AI Agent frameworks and Python. I am passionate about becoming an active open-source contributor to learn, collaborate, and grow with the community.
+I am caoyu who currently working as a Java Software Developer, while diving deep into AI Agent frameworks and Python. I am passionate about becoming an active open-source contributor to learn, collaborate, and grow with the community.
 
 I am the captain of this ship. This ship 🛰️ sails through the vast ocean of code and innovation. Well grab the firm handle closest to you because we are gonna go warp speed to explore my universe.
 
