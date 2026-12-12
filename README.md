@@ -4,12 +4,9 @@ I am caoyu who currently working as a Java Software Developer, while diving deep
 
 I am the captain of this ship. This ship 🛰️ sails through the vast ocean of code and innovation. Well grab the firm handle closest to you because we are gonna go warp speed to explore my universe.
 
-<details>
-  <summary><i> Click <b> Here </b> to enter the Warp Speed and know more about my universe! </i>
 <p align="center">  
-  <img align="middle" src="https://media.giphy.com/media/26uf9QPzzlKPvQG5O/giphy.gif" width="120" height="120"  alt=""/>
-  <img align="middle" src="https://media.giphy.com/media/USt6UttIL6e8hsK5Q7/giphy.gif" width="150" height="120"  alt=""/> 
-</p> </summary>  
+  <img align="middle" src="https://media1.tenor.com/m/sOc_n7d1QWMAAAAd/turn-anime.gif" width="120" height="120"  alt=""/>
+</p>
 
 <p align="center">
   <img align="right" src="https://media.giphy.com/media/j2NDJZct5aXPzQItQ9/giphy.gif" width="300" height="300"  alt=""/>
@@ -33,7 +30,6 @@ We have sped and warped through my universe. Want to connect? Reach out at:
 <a href="https://github.com/caoyu">
 <img align="right" alt="GitHub" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/github.svg" />
 </a>
-</details>
 
 <p align="center">
 <img align="middle" src="https://media.giphy.com/media/26AHqZycSplGWWPAI/giphy.gif" width="250" height="250"  alt=""/>
