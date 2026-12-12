@@ -1,4 +1,4 @@
-# Welcome aboard my code station <img align="right" src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="50" height="50" />🚀
+# Welcome aboard my code station>🚀
 
 I am caoyu who currently working as a Java Software Developer, while diving deep into AI Agent frameworks and Python. I am passionate about becoming an active open-source contributor to learn, collaborate, and grow with the community.
 
