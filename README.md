@@ -2,14 +2,12 @@
 
 I am caoyu who currently working as a Java Software Developer, while diving deep into AI Agent frameworks and Python. I am passionate about becoming an active open-source contributor to learn, collaborate, and grow with the community.
 
-I am the captain of this ship. This ship 🛰️ sails through the vast ocean of code and innovation. Well grab the firm handle closest to you because we are gonna go warp speed to explore my universe.
-
 <p align="center">  
   <img align="middle" src="https://media1.tenor.com/m/sOc_n7d1QWMAAAAd/turn-anime.gif" width="120" height="120"  alt=""/>
 </p>
 
 <p align="center">
-  <img align="right" src="https://media.giphy.com/media/j2NDJZct5aXPzQItQ9/giphy.gif" width="300" height="300"  alt=""/>
+  <img align="right" src="https://media1.tenor.com/m/p0kz7NOqxTkAAAAC/kaito-typing.gif" width="300" height="300"  alt=""/>
 </p>
 
 - 🎓 Graduated from [Lanzhou University](https://www.lzu.edu.cn) with a degree in Computer Science
@@ -27,7 +25,7 @@ We have sped and warped through my universe. Want to connect? Reach out at:
 <a href="mailto:chengdiss89@gmail.com">
 <img align="right" alt="Gmail" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/gmail.svg" />
 </a>
-<a href="https://github.com/caoyu">
+<a href="https://github.com/caoyu6">
 <img align="right" alt="GitHub" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/github.svg" />
 </a>
 
